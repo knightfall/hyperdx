@@ -96,7 +96,6 @@
     "@stryker-mutator/core/minimatch": "^9.0.5",
     "diff": "^5.2.2",
     "on-headers": "^1.1.0",
-    "fast-xml-parser": "^4.5.6",
     "systeminformation": "^5.33.19",
     "@asyncapi/specs": "6.11.1"
   },
